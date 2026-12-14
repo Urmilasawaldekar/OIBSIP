@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Northstar dashboard.">
+  <title>Dashboard | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <main class="dashboard-shell">
+    <header class="dashboard-header">
+      <a class="brand" href="dashboard.html" aria-label="Northstar dashboard">
+        <span class="brand-icon" aria-hidden="true">N</span>
+        <span>northstar</span>
+      </a>
+      <button class="logout-button" id="logout-button" type="button">Log out <span aria-hidden="true">↗</span></button>
+    </header>
+
+    <p class="form-message" id="form-message" role="status" aria-live="polite">Checking your demo session...</p>
+
+    <section class="welcome-card" id="dashboard-content" aria-labelledby="welcome-title" hidden>
+      <p class="eyebrow">YOUR SPACE</p>
+      <h1 id="welcome-title">You're signed in.</h1>
+      <p class="card-intro">Welcome to your Northstar dashboard.</p>
+      <div class="account-row">
+        <span class="account-avatar" aria-hidden="true">N</span>
+        <div>
+          <span class="account-label">SIGNED IN AS</span>
+          <p id="account-email" class="account-email"></p>
+        </div>
+      </div>
+      <div class="notice" role="note">
+        This is a front-end demonstration. The session and dashboard check can be altered in browser tools; do not use this pattern to protect real data.
+      </div>
+    </section>
+  </main>
+</body>
+</html>

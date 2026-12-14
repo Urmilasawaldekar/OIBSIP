@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a Northstar demo account.">
+  <title>Create account | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body data-page="register">
+  <main class="auth-shell">
+    <a class="brand" href="index.html" aria-label="Northstar home">
+      <span class="brand-icon" aria-hidden="true">N</span>
+      <span>northstar</span>
+    </a>
+
+    <section class="auth-card" aria-labelledby="page-title">
+      <p class="eyebrow">GET STARTED</p>
+      <h1 id="page-title">Create account</h1>
+      <p class="card-intro">A few details and you're ready to go.</p>
+
+      <div class="notice" role="note">
+        Demo only: this client-side example is not secure for real accounts or sensitive information.
+      </div>
+      <p class="form-message" id="form-message" role="alert" aria-live="polite" hidden></p>
+
+      <form id="register-form" novalidate>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required>
+        <p class="field-hint">Use at least 8 characters and include at least 1 number.</p>
+
+        <button class="primary-button" type="submit">Register <span aria-hidden="true">→</span></button>
+      </form>
+
+      <p class="switch-page">Already registered? <a href="index.html">Sign in</a></p>
+    </section>
+
+    <p class="page-footnote">A small authentication demo, built for learning.</p>
+  </main>
+</body>
+</html>
