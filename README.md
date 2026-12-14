@@ -16,13 +16,9 @@ Each project folder contains its own README with project details and usage instr
 
 ## Run a project
 
-Most projects can be opened by opening their `index.html` file in a browser. The Login Authentication System uses browser storage and should be run from a local server. From this repository folder, start one with:
+Most projects can be opened by opening their `index.html` file in a browser. The Login Authentication System uses browser storage and should be run from a local server. From this repository folder, 
 
-```powershell
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000/` and select a project. No build step or package installation is required.
+ No build step or package installation is required.
 
 Some pages load images or fonts from external services and need an internet connection.
 
